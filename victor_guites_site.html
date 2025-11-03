@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Victor Guites — Tráfego & Performance | Santa Maria, RS</title>
+  <meta name="description" content="Gestor de tráfego em Santa Maria (RS). Gestão de Google Ads, Meta Ads, funis de conversão e relatórios. Portfólio e contato." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --black: #0B0B0D;
+      --purple: #7A33FF;
+      --white: #FFFFFF;
+      --muted: #bfc3d6;
+      --card: rgba(255,255,255,0.04);
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:var(--black);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .container{max-width:1200px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:6px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:var(--purple);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--black);font-size:18px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .cta-top{background:var(--purple);color:var(--black);padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr;gap:30px;align-items:center;padding:34px 0}
+    .hero h1{font-size:36px;margin:0;line-height:1.02}
+    .hero p{color:var(--muted);margin-top:14px;max-width:720px}
+    .hero .buttons{margin-top:22px;display:flex;gap:12px}
+    .btn-primary{background:var(--purple);color:var(--black);padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-outline{border:1px solid rgba(255,255,255,0.08);padding:11px 18px;border-radius:10px;color:var(--muted);text-decoration:none}
+
+    .hero-visual{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(122,51,255,0.06), transparent);border-radius:18px;padding:26px}
+    .hero-photo{width:320px;height:320px;border-radius:14px;background:linear-gradient(135deg,#0b0b0d, #111);display:flex;align-items:center;justify-content:center;color:var(--muted);border:1px solid rgba(255,255,255,0.04)}
+
+    /* Card white section */
+    .card-section{background:var(--white);color:var(--black);padding:34px;border-radius:18px;margin-top:-40px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .card-grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .service-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+    .service{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* Portfolio */
+    .portfolio{padding:34px 0}
+    .portfolio-grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .case{background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+    .case img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+
+    /* Testimonials */
+    .testimonials{display:grid;grid-template-columns:1fr;gap:12px}
+    .quote{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* CTA */
+    .final-cta{background:linear-gradient(90deg, rgba(122,51,255,0.07), rgba(0,0,0,0.06));padding:28px;border-radius:14px;margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+    /* Contact */
+    footer{padding:28px 0}
+    .contact-card{background:var(--white);color:var(--black);padding:20px;border-radius:12px}
+    .form input,.form textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.08);margin-top:10px}
+    .form button{background:var(--purple);color:var(--black);padding:12px 14px;border-radius:10px;border:none;margin-top:10px;font-weight:700}
+
+    /* Footer */
+    .site-footer{color:var(--muted);text-align:center;padding:18px 0;font-size:14px}
+
+    /* Responsive */
+    @media(min-width:760px){
+      .hero{grid-template-columns:1fr 420px}
+      .card-grid{grid-template-columns:1fr 1fr}
+      .service-grid{grid-template-columns:repeat(3,1fr)}
+      .portfolio-grid{grid-template-columns:repeat(3,1fr)}
+      .testimonials{grid-template-columns:repeat(2,1fr)}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">VG</div>
+        <div>
+          <div style="font-weight:800">Victor Guites</div>
+          <div style="font-size:13px;color:var(--muted)">Tráfego & Performance — Santa Maria, RS</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio" style="margin-left:16px">Portfólio</a>
+        <a href="#depoimentos" style="margin-left:16px">Depoimentos</a>
+        <a class="cta-top" href="#contato" style="margin-left:20px">Fale comigo</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Impulsione suas vendas com estratégias de tráfego pago que geram resultados</h1>
+        <p>Sou <strong>Victor Guites</strong>, gestor de tráfego em <strong>Santa Maria (RS)</strong>. Ajudo empresas locais a atrair clientes e aumentar o faturamento com campanhas otimizadas para Google Ads e Meta Ads.</p>
+
+        <div class="buttons">
+          <a href="#contato" class="btn-primary">Quero Aumentar Minhas Vendas</a>
+          <a href="#portfolio" class="btn-outline">Ver Portfólio</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Especialidades: Google Ads · Meta Ads · Remarketing · Funis de Conversão · Campanhas Locais</div>
+      </div>
+
+      <aside class="hero-visual">
+        <div class="hero-photo">Foto profissional / Destaque</div>
+      </aside>
+    </section>
+
+    <!-- ABOUT CARD -->
+    <section class="card-section">
+      <div style="display:flex;gap:24px;flex-direction:column">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:260px">
+            <h2 style="margin:0 0 8px 0;font-size:28px">Quem Sou</h2>
+            <p style="margin:0;color:#4b4b4b">Sou apaixonado por performance e resultados reais. Comecei no marketing digital ajudando pequenos negócios de Santa Maria a crescerem online — hoje gerencio campanhas para marcas que buscam <strong>crescimento previsível</strong> e <strong>retorno sobre investimento</strong>. Trabalho com segmentação local, otimização de criativos, testes A/B e análise de dados para transformar anúncios em vendas reais.</p>
+          </div>
+
+          <div style="flex:1;min-width:260px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div class="service">
+              <strong>Google Ads</strong>
+              <div style="margin-top:8px;color:var(--muted);font-size:14px">Campanhas de pesquisa e performance para captação de leads e vendas.</div>
+            </div>
+            <div class="service">
+              <strong>Meta Ads</strong>
+              <div style="margin-top:8px;color:var(--muted);font-size:14px">Top‑of‑funnel, remarketing e criativos otimizados para conversão.</div>
+            </div>
+            <div class="service">
+              <strong>Funis de Conversão</strong>
+              <div style="margin-top:8px;color:var(--muted);font-size:14px">Estratégias para transformar tráfego em clientes recorrentes.</div>
+            </div>
+            <div class="service">
+              <strong>Relatórios</strong>
+              <div style="margin-top:8px;color:var(--muted);font-size:14px">Métricas claras e acompanhamento com reuniões estratégicas.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicos" style="padding:30px 0">
+      <h2 style="margin:0 0 8px 0">O que Eu Faço</h2>
+      <p style="color:var(--muted)">Serviços pensados para resultados mensuráveis e escaláveis.</p>
+
+      <div class="service-grid" style="margin-top:18px">
+        <div class="service">
+          <strong>Gestão de Tráfego Pago</strong>
+          <div style="margin-top:8px;color:var(--muted);font-size:14px">Criação e otimização de campanhas no Google e Meta focadas em ROAS e CPL.</div>
+        </div>
+        <div class="service">
+          <strong>Estratégia de Conversão</strong>
+          <div style="margin-top:8px;color:var(--muted);font-size:14px">Auditoria de funil, criação de landing pages e CRO.</div>
+        </div>
+        <div class="service">
+          <strong>Relatórios & Acompanhamento</strong>
+          <div style="margin-top:8px;color:var(--muted);font-size:14px">Relatórios mensais, dashboards e reuniões para tomada de decisão.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+      <h2 style="margin:0 0 8px 0">Portfólio</h2>
+      <p style="color:var(--muted)">Casos de clientes e resultados locais que mostram a qualidade do trabalho.</p>
+
+      <div class="portfolio-grid" style="margin-top:18px">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Luciano Car Veículos">
+          <h3 style="margin-top:12px;margin-bottom:6px">Luciano Car Veículos</h3>
+          <div style="color:var(--muted);font-size:14px">+72% de leads qualificados em 60 dias com campanhas segmentadas de Meta Ads.</div>
+          <p style="margin-top:8px;color:var(--muted);font-size:13px">Campanhas segmentadas de Meta Ads, otimização de criativos e funil local para revenda multimarcas.</p>
+          <div style="margin-top:12px"><a href="#contato" class="btn-primary">Ver Case Completo</a></div>
+        </article>
+
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Bah Streetwear">
+          <h3 style="margin-top:12px;margin-bottom:6px">Bah Streetwear</h3>
+          <div style="color:var(--muted);font-size:14px">Aumento de 48% no faturamento após 3 meses de otimização.</div>
+          <p style="margin-top:8px;color:var(--muted);font-size:13px">Estratégia de remarketing e tops‑of‑funnel com criativos otimizados para conversão em e‑commerce.</p>
+          <div style="margin-top:12px"><a href="#contato" class="btn-primary">Ver Case Completo</a></div>
+        </article>
+
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Santa Imóveis">
+          <h3 style="margin-top:12px;margin-bottom:6px">Santa Imóveis</h3>
+          <div style="color:var(--muted);font-size:14px">Redução de 37% no custo por lead com estratégia combinada de Google e Meta Ads.</div>
+          <p style="margin-top:8px;color:var(--muted);font-size:13px">Sinergia entre Google e Meta Ads, anúncios de pesquisa e campanhas de captação local.</p>
+          <div style="margin-top:12px"><a href="#contato" class="btn-primary">Ver Case Completo</a></div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:18px">
+        <a href="#contato" class="btn-primary">Ver Portfólio Completo</a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="depoimentos" style="padding:18px 0">
+      <h2 style="margin:0 0 8px 0">O Que Dizem Meus Clientes</h2>
+      <div class="testimonials" style="margin-top:12px">
+        <blockquote class="quote">“O Victor transformou nossos anúncios. Passamos a receber contatos todos os dias.”<cite style="display:block;margin-top:10px;color:var(--muted)">— Luciano Oliveira, Luciano Car Veículos</cite></blockquote>
+        <blockquote class="quote">“Antes a gente gastava e não sabia com o quê. Agora cada real tem retorno.”<cite style="display:block;margin-top:10px;color:var(--muted)">— Jennifer Silva, Bah Streetwear</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div>
+        <h3 style="margin:0 0 6px 0">Pronto para Dar o Próximo Passo?</h3>
+        <p style="margin:0;color:var(--muted)">Vamos criar uma estratégia que coloca sua empresa na frente — e seus concorrentes para trás.</p>
+      </div>
+      <div>
+        <a class="btn-primary" href="#contato">Fale Comigo Agora</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contato">
+      <div style="display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px">
+        <div class="contact-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <h3 style="margin:0 0 8px 0">Vamos conversar?</h3>
+              <p style="margin:0 0 12px 0;color:var(--muted)">Atendo empresas de Santa Maria e região. Me mande uma mensagem e vamos planejar sua próxima campanha.</p>
+
+              <div style="font-size:14px;color:var(--muted)">
+                <div>📧 contato@victorguites.com</div>
+                <div>📍 Santa Maria, RS</div>
+                <div>📱 <a href="https://wa.me/55999999999" style="color:var(--purple);text-decoration:none">WhatsApp</a> — @victorguites</div>
+              </div>
+            </div>
+
+            <div style="flex:1;min-width:240px">
+              <form class="form" onsubmit="event.preventDefault();alert('Mensagem enviada! (Exemplo)');">
+                <input type="text" placeholder="Seu nome" required />
+                <input type="email" placeholder="E-mail" required />
+                <input type="tel" placeholder="Telefone / WhatsApp" />
+                <textarea rows="4" placeholder="Como posso te ajudar?"></textarea>
+                <button type="submit">Enviar Mensagem</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer">© 2025 — Victor Guites | Gestor de Tráfego em Santa Maria - RS</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
